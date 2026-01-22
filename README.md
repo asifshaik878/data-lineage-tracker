@@ -22,6 +22,7 @@ This allows users to query the lineage history of any dataset using REST APIs.
 ---
 
 ## Project Folder Structure
+```json
 
 data-lineage-tracker/
 │
@@ -41,6 +42,7 @@ data-lineage-tracker/
 ├── lineage.db # SQLite database file (auto-created)
 ├── requirements.txt
 └── README.md
+```
 
 ---
 
